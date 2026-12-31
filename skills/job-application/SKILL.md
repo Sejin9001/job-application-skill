@@ -59,7 +59,7 @@ description: Prepare a job application and interview from a posting the user cho
 
 ## 4. 기록
 
-- 사용자 확인이나 답을 받으면 같은 차례에 `cards.md`, `profile.md`, `application.md`, `tracker.csv`를 고친다. "모름"으로 답한 항목에는 "모름"이라고 적는다.
+- 사용자 확인이나 답을 받으면 같은 차례에 `cards.md`, `profile.md`, `application.md`, `tracker.csv`를 고친다. "모름"으로 답한 항목은 정리표와 요건 대응의 "추가 확인 필요"를 "모름"으로 바꾼다.
 - 대화 중 사용자가 직접 말한 새 경력 사실은 말한 범위대로 경력 정리표에 적고, 빠진 핵심 빈칸이나 기존 항목과 다른 점만 묻는다. 제출한 파일은 그대로 둔다.
 - 같은 회사의 이전 지원 건이 있으면 그 조사를 다시 하지 않고 바뀐 것만 더한다.
 
