@@ -19,7 +19,7 @@ description: Prepare a job application and interview from a posting the user cho
 
 - `job-search/profile.md`: 출발점, 희망 조건, 면접 습관([templates/profile.md](templates/profile.md))
 - `job-search/cards.md`: 경력 정리표(항목별 사실)와 면접용 경험 이야기([templates/cards.md](templates/cards.md))
-- `job-search/tracker.csv`: 지원 건 목록([templates/tracker.csv](templates/tracker.csv))
+- `job-search/tracker.csv`: 지원 건 목록. `submitted_file`은 제출한 뒤 채운다([templates/tracker.csv](templates/tracker.csv))
 - `job-search/applications/<YYYYMMDD_회사_직무>/application.md`: 지원 건 하나의 공고·대응·점검·면접 기록([templates/application.md](templates/application.md)). 초안과 제출본은 같은 폴더의 `drafts/`에 둔다.
 
 공고·이력 없이 시작했거나 할 수 있는 일을 물으면 전체 진행 지도(`① 공고 핵심 파악 → ② 경력 정리·확인 질문 → ③ 맞춤 서류 초안·교차 점검 → ④ 최종본 완성 → (선택) ⑤ 모의면접·복기 → ⑥ 결과 후·처우 점검`), 준비물, 예시 요청 3개를 5~7줄 이내로 안내한다. 사용자에게는 내부 용어 대신 경력 정리표·경력 번호·검토용 초안·교차 점검처럼 쉬운 말로 안내한다.

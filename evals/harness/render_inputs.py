@@ -32,9 +32,6 @@ def to_pdf(md, out, linkedin=False):
     pdf.add_font("M", "B", FONT_B)
     pdf.set_auto_page_break(True, 15)
     pdf.add_page()
-    if linkedin:
-        pdf.set_font("M", "", 8)
-        pdf.cell(0, 5, "www.linkedin.com/in/example-profile", new_x="LMARGIN", new_y="NEXT")
     for kind, text in lines(md):
         if kind == "blank":
             pdf.ln(2)

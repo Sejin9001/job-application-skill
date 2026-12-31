@@ -35,7 +35,7 @@ One line about the company (industry, size, team).
 ## Skills & Languages
 
 - Tools: <tool (what you did with it)>
-- Languages: <language – level (test and year, or how it was used at work)>
+- Languages: <language – test and year, or how it was used at work; name only until confirmed>
 
 ## File
 
