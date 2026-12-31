@@ -81,7 +81,30 @@ claude plugin marketplace update job-application-skill
 claude plugin update job-application@job-application-skill
 ```
 
-### Codex 등 그 밖의 AI 도구
+### Codex, Antigravity
+
+터미널에서 한 줄을 실행합니다. [Node.js](https://nodejs.org) 22.20 이상이 필요합니다.
+
+```text
+npx skills add Sejin9001/job-application-skill -g -a codex antigravity
+```
+
+하나만 쓰면 `-a codex`나 `-a antigravity`로 바꿉니다. 새 버전으로 바꿀 때는 아래 한 줄을 실행합니다.
+
+```text
+npx skills update job-application -g
+```
+
+`skills`는 Vercel이 만든 [외부 설치 도구](https://github.com/vercel-labs/skills)이고 익명 사용 기록을 보냅니다. 원하지 않으면 환경 변수 `DISABLE_TELEMETRY=1`을 설정하고 실행하세요.
+
+Node.js 없이 Codex에 설치하려면 Codex 명령어 두 줄을 씁니다.
+
+```text
+codex plugin marketplace add Sejin9001/job-application-skill
+codex plugin add job-application@job-application-skill
+```
+
+### 명령어를 쓰기 어렵거나 다른 AI 도구를 쓸 때
 
 저장소 첫 화면의 `Code → Download ZIP`으로 내려받아 압축을 풀고, `skills/job-application` 폴더를 그 도구의 skill 폴더에 복사합니다. 새 버전으로 바꿀 때는 예전 폴더를 지우고 새로 받은 폴더를 넣습니다. Codex, Gemini CLI, Antigravity, GitHub Copilot은 작업 폴더의 `.agents/skills/`이고, 어느 폴더에서나 쓰려면 홈 폴더의 `~/.agents/skills/`입니다.
 
