@@ -1,0 +1,17 @@
+{
+  "name": "job-application-skill",
+  "description": "공고와 이력서로 면접에서 끝까지 설명할 수 있는 지원 서류를 만들고 면접 연습까지 돕는 한국 채용용 AI 도우미",
+  "owner": {
+    "name": "Sejin9001"
+  },
+  "plugins": [
+    {
+      "name": "job-application",
+      "description": "공고와 이력서로 면접에서 끝까지 설명할 수 있는 지원 서류를 만들고 면접 연습까지 돕는 한국 채용용 AI 도우미",
+      "source": "./",
+      "skills": [
+        "./skills/job-application"
+      ]
+    }
+  ]
+}

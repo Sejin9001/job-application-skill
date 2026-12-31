@@ -1,0 +1,7 @@
+/job-search/
+.env
+*.local.md
+.venv/
+evals/local/
+evals/runs/
+__pycache__/
